@@ -21,6 +21,8 @@
 </ul>
 <p>This project was developed as part of the <strong>Hack2Skill Google Solution Challenge 2025</strong> to address <strong>UN SDG 13: Climate Action</strong> and <strong>UN SDG 2: Zero Hunger</strong>.</p>
 <hr>
+
+<hr>
 <h2>🛠️ Tech Stack</h2>
 
 Technology | Usage
@@ -88,7 +90,7 @@ GEMINI_API_KEY=your_gemini_api_key
 ├── README.md                # Project overview
 </code></pre>
 <hr>
-<h2>📤 Deployment</h2>
+<h2>📤 Deployment (In Progress)</h2>
 <p>To simplify and safely deploy:</p>
 <ul>
 <li>
@@ -136,7 +138,7 @@ __pycache__/
 <p>Pull requests are welcome! Open issues for feedback or collaboration.</p>
 <hr>
 <h2>📬 Contact</h2>
-<p>Project by: [Your Team Name or Developer Name]
+<p>Project by: [Your Team Name or Developer Name]<br>
 Hack2Skill Google Solution Challenge 2025</p>
 <hr>
 <h2>⭐️ Star &amp; Support</h2>
