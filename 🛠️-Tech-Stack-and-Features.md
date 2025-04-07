@@ -1,38 +1,16 @@
 <html>
-
 <body>
-        <h2>🛠️ Tech Stack</h2>
+<!--StartFragment--><h2 data-pm-slice="1 1 []"><span>🛠️ Tech Stack</span></h2>
+Technology | Usage
+-- | --
+Firebase Firestore | Farmer data storage
+Firebase Admin SDK | Firestore access
+Google Gemini API | AI-based weather summary generation
+Twilio | SMS alerts
+Python | Main programming language
+schedule (lib) | Periodic weather checking
+dotenv | Secure credential management
 
-        Technology | Usage
-        -- | --
-        Firebase Firestore | Farmer data storage
-        Firebase Admin SDK | Firestore access
-        Google Gemini API | AI-based weather summary generation
-        Twilio | SMS alerts
-        Python | Main programming language
-        schedule (lib) | Periodic weather checking
-        dotenv | Secure credential management
-
-
-        <hr>
-        <h2>🔧 Features</h2>
-        <ul>
-            <li>
-                <p>🌤️ AI-generated weather reports</p>
-            </li>
-            <li>
-                <p>⚠️ Alert detection system (e.g., storms, floods, droughts)</p>
-            </li>
-            <li>
-                <p>📩 Twilio SMS notifications</p>
-            </li>
-            <li>
-                <p>🔄 Hourly job scheduling</p>
-            </li>
-            <li>
-                <p>🔐 Secure environment variable usage</p>
-            </li>
-        </ul>
-</html>
-
+<div><hr></div><h2><span>🔧 Features</span></h2><ul data-spread="false"><li><p><span>🌤️ AI-generated weather reports</span></p></li><li><p><span>⚠️ Alert detection system (e.g., storms, floods, droughts)</span></p></li><li><p><span>📩 Twilio SMS notifications</span></p></li><li><p><span>🔄 Hourly job scheduling</span></p></li><li><p><span>🔐 Secure environment variable usage</span></p></li></ul><div><hr></div><h2></h2><!--EndFragment-->
 </body>
+</html>
