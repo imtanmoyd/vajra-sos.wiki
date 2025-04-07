@@ -1,3 +1,6 @@
+<html>
+
+<body>
         <h2>🛠️ Tech Stack</h2>
 
         Technology | Usage
@@ -30,3 +33,6 @@
                 <p>🔐 Secure environment variable usage</p>
             </li>
         </ul>
+</html>
+
+</body>
